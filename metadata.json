@@ -1,0 +1,6 @@
+{
+  "name": "Modular MLM Payout Engine",
+  "description": "Yüksek performanslı, durumsuz (stateless) ve strateji deseni tabanlı çok seviyeli pazarlama (MLM) hak ediş hesaplama motoru ve etkileşimli API oyun alanı.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
